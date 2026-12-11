@@ -11,3 +11,10 @@
 // Timer done
 
 // your code
+console.log("start");
+setTimeout(() => {
+    console.log('Timer done');
+
+}, 1000);
+
+console.log("End");

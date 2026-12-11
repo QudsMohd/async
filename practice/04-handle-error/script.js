@@ -28,3 +28,4 @@ function loadData(shouldFail) {
 const shouldFail = true;
 
 // your code
+loadData().then((v) => console.log(v)).catch((e) => console.log(e.massege)).finally(() => console.log("Fineshed"))

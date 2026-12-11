@@ -25,3 +25,14 @@ function getOrders(user) {
 }
 
 // your code
+getUser().then((user) => {
+  console.log(`User: ${user.name}`);
+  return getOrders(user);
+}).then((orders) => {
+  console.log(`Orders: ${orders}`);
+
+}).catch((e) => {
+  console.log(`Error: ${e.message}`);
+}).finally(() => {
+  console.log("Done");
+})

@@ -16,3 +16,5 @@ function loadProduct() {
 }
 
 // your code
+console.log("Loading product...");
+loadProduct().then((v) => console.log(`${v.name} costs ${v.price}`));

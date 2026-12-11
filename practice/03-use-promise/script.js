@@ -10,9 +10,11 @@
 // User: Aisha
 
 function loadUser() {
-  return new Promise((resolve) => {
-    setTimeout(() => resolve({ id: 1, name: "Aisha" }), 300);
+  return new Promise((resolve, reject) => {
+    setTimeout(() => reject(new Error("Error")), 300);
+    
   });
 }
 
 // your code
+loadUser().then((v) => console.log(v)).catch((e) => console.log(e)).finally(() => console.log("Done"))

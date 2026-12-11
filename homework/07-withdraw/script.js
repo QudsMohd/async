@@ -10,3 +10,18 @@
 // Error: Not enough money
 
 // your code
+function withdraw(balance, amount) {
+    return new Promise((res, rej) => {
+       setTimeout(() => {
+         if (amount<= balance) {
+            return res(`New balance: ${balance -amount}`)
+        } else {
+            return rej(new Error("Not enough money"))
+        }
+
+       }, 100)
+    })
+}
+
+withdraw(100,30).then(console.log).catch((e) => {console.log(`Error: ${e.message}`)});
+withdraw(100, 150).then(console.log).catch((e) => {console.log(`Error: ${e.message}`)});
